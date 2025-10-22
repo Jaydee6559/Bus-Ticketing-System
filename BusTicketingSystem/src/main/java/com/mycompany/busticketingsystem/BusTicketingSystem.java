@@ -4,6 +4,8 @@
 
 package com.mycompany.busticketingsystem;
 
+import view.LoginFrame;
+
 /**
  *
  * @author jayde
@@ -11,6 +13,9 @@ package com.mycompany.busticketingsystem;
 public class BusTicketingSystem {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        LoginFrame loginFrame = new LoginFrame();
+        loginFrame.setVisible(true);
+        loginFrame.pack();
+        loginFrame.setLocationRelativeTo(null);
     }
 }
